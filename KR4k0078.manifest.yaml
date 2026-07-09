@@ -1,0 +1,996 @@
+canonical_identifier: bkk:krp/KR4k0078/v1
+canonical_location: https://kanripo.org/bkk/KR4k0078/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:80d2d927b8deb12efb4a2db45a88623d21d8eb0caa5df4e1fce34edd8ec300b3
+assets:
+  parts:
+  - {seq: 0, filename: KR4k0078_000.yaml, hash: 'sha256:1e44404a25f9ce7032d24da6121d9c562b7565d4ee4b1eafad20bf4b0e37b198'}
+  - {seq: 1, filename: KR4k0078_001.yaml, hash: 'sha256:7ad520230d2e5c1db275cbbebc46376d0801a5ab70c0c8686f501d0f6596bdb3'}
+  - {seq: 2, filename: KR4k0078_002.yaml, hash: 'sha256:e19d10eb8f39a3e794bc621588df880172fe99ecaa384ff6f346dcd5992d9564'}
+  - {seq: 3, filename: KR4k0078_003.yaml, hash: 'sha256:8e64a7e817e9de234a57f1bfdfbc3048d18a544bd155923a3571aac7392abc96'}
+  - {seq: 4, filename: KR4k0078_004.yaml, hash: 'sha256:62fb47a7723b675fe0715c8bb679226ba6307ca240ec2b464c1a8c4a57dfe92b'}
+  - {seq: 5, filename: KR4k0078_005.yaml, hash: 'sha256:6586c98a139e65db01e8629979baf4b3702f0953cece15fc24a1c5ce7509fd8b'}
+  - {seq: 6, filename: KR4k0078_006.yaml, hash: 'sha256:5aa787299ffc8b538640a1e2ec4872d31b4779babf564d2695dd4ad5941358a8'}
+  - {seq: 7, filename: KR4k0078_007.yaml, hash: 'sha256:0645789cae40e9f606b705eeca0ac68242b51b350d5fc7217e5db7bc44f4293f'}
+  - {seq: 8, filename: KR4k0078_008.yaml, hash: 'sha256:fca3ed6b06a88b337b12a61526e8eb1cbf62bf3a10bafd7b8859c716f7ab377f'}
+  - {seq: 9, filename: KR4k0078_009.yaml, hash: 'sha256:96e94869b4b5963f59dc30243591420be2aa0d2fea0829e0bff166421ba8e050'}
+  - {seq: 10, filename: KR4k0078_010.yaml, hash: 'sha256:3832bc76b40f96aaec54f061e928c4f984819d084da58be23bda95dbdcb8354b'}
+  - {seq: 11, filename: KR4k0078_011.yaml, hash: 'sha256:abbad582382ccb723953f9322d1dbf3629e58ab2393eb34ee155dd5995ae45f7'}
+  - {seq: 12, filename: KR4k0078_012.yaml, hash: 'sha256:c32bdc9f869b19d218c92af8f5cddb60bee6e2809e3c674bb5536504bd9370a2'}
+  - {seq: 13, filename: KR4k0078_013.yaml, hash: 'sha256:6de7fc199d3d20aee1c456e715bd47cb9c5a97850657590bd93893d55aba7f05'}
+  - {seq: 14, filename: KR4k0078_014.yaml, hash: 'sha256:fed6e33f44b9f182edaf27a6b323fbe10c267ff4a32f37e9ac141635de876a8a'}
+  - {seq: 15, filename: KR4k0078_015.yaml, hash: 'sha256:d7a8e9e736292ad29f8435863a9302191baf73f73063583da1545a24b31c2d75'}
+  - {seq: 16, filename: KR4k0078_016.yaml, hash: 'sha256:691cc54f3cf29f4cdd4ac5e3101639bae173524e6ce827d76d21383ada13c42d'}
+  - {seq: 17, filename: KR4k0078_017.yaml, hash: 'sha256:e4a1f5cd5b4ece60328ef5d4494a1024139540f2b000c298ee0870d5610075e3'}
+  - {seq: 18, filename: KR4k0078_018.yaml, hash: 'sha256:e08aba8d3c00a59491a207a8a0390c7ae8367dc86ca4245fb01db356f29cbf2d'}
+  - {seq: 19, filename: KR4k0078_019.yaml, hash: 'sha256:324cafe162b72483335ebbeb726e7e51b682cd16a4bf55ebfd4fc7d4c10bab6b'}
+  - {seq: 20, filename: KR4k0078_020.yaml, hash: 'sha256:42ba5f306ab10d3ca7ee2b4353ce80e66c93a03d291c3095d5e0b29d72edea23'}
+  - {seq: 21, filename: KR4k0078_021.yaml, hash: 'sha256:67a3bc3ada8d0fdb09727a63955f3997be06d34ef0d1f7f3a52eaf6b9611b813'}
+  - {seq: 22, filename: KR4k0078_022.yaml, hash: 'sha256:3fc9715d5f108e39d6d90c018d0b9ba91eec380b1151e362050867a2296ca4b8'}
+  - {seq: 23, filename: KR4k0078_023.yaml, hash: 'sha256:4cc68873c5685d3239466e4aa6aa27467e7570d563bcccd6c0f380da73363db2'}
+  - {seq: 24, filename: KR4k0078_024.yaml, hash: 'sha256:294a56ca12f01dcae2802e497e8dc1227f5f8e6e8585e8907fa1119e818fbf9e'}
+  - {seq: 25, filename: KR4k0078_025.yaml, hash: 'sha256:6ba0744854a487adaee4b21313594d02b02887177bf61ea7552261bef60a3a3c'}
+  - {seq: 26, filename: KR4k0078_026.yaml, hash: 'sha256:aeb33db4d1147fc64000ed17f55f3baea14ca2e88b7a461adce21152b5024a1a'}
+  - {seq: 27, filename: KR4k0078_027.yaml, hash: 'sha256:bc5e967a47cc2a4c2744079fe05a23e97dbcd51bbf5ddcf846dd989246724038'}
+  - {seq: 28, filename: KR4k0078_028.yaml, hash: 'sha256:30dc26199d58bd6876da569c5cfd5a1eadd5fdaeb083263c3877e9b3deb0f748'}
+  - {seq: 29, filename: KR4k0078_029.yaml, hash: 'sha256:6728d37a35b6a44330a3e954d8e8dad882ab62cdbca9a668a017975773af118b'}
+  - {seq: 30, filename: KR4k0078_030.yaml, hash: 'sha256:3534ec5290ab8e4ac106256729ceb8cb303e77cb1a41087205911f9ab4503d3a'}
+  - {seq: 31, filename: KR4k0078_031.yaml, hash: 'sha256:77a59a0c8fa046b1c914a3b6ee1702de9ced685833896486bb9320b8f5369a8a'}
+  - {seq: 32, filename: KR4k0078_032.yaml, hash: 'sha256:a24ca87f0634456db5d9d90e4cc73f2a2610dcce712c0a247395418332323f8a'}
+  - {seq: 33, filename: KR4k0078_033.yaml, hash: 'sha256:c30426d7e64159d32332bf8038a881dfff240a11ac54effbf96759c3a8746b6d'}
+  - {seq: 34, filename: KR4k0078_034.yaml, hash: 'sha256:b166d88acefe39e8c0599b57ebf31a3076d51de5e56ff55dc1ef62161059db5e'}
+  - {seq: 35, filename: KR4k0078_035.yaml, hash: 'sha256:5ffd6adef129b4359e9e8ea35bfa6a9e9baac252e60576b01833a2b19d2e05a9'}
+  - {seq: 36, filename: KR4k0078_036.yaml, hash: 'sha256:ae8a2e09544e888eb53667b5bccb4ccf775844eb6f40bb198887dceb3b97b1d1'}
+  - {seq: 37, filename: KR4k0078_037.yaml, hash: 'sha256:8db3abe0954fd687d7995fe226b6c08551f523c962f57130b03037d53b19fc75'}
+  - {seq: 38, filename: KR4k0078_038.yaml, hash: 'sha256:b221ad402e29e3aa1f55afa350408c6fadf0d36c160606d616c7b555624d2e11'}
+  - {seq: 39, filename: KR4k0078_039.yaml, hash: 'sha256:45ba09f74265b733ad6e3b4666d32cb0b19132bf8094aa7fab8aeb91dc8f706b'}
+  - {seq: 40, filename: KR4k0078_040.yaml, hash: 'sha256:366af66a18d433ef228f39f1a0bf879dc9c562cda5510e12093b8b33551a8d66'}
+  - {seq: 41, filename: KR4k0078_041.yaml, hash: 'sha256:a14a960b97377c24a42fa4692f1e03ce28c807c4273fdacace4a2e5dee4d4e17'}
+  - {seq: 42, filename: KR4k0078_042.yaml, hash: 'sha256:45a3633ddfd3b1c4005910ad5fab29c2242b4b36161a242ac2008508ee7d9f53'}
+  - {seq: 43, filename: KR4k0078_043.yaml, hash: 'sha256:4494404c1d72fe03cb026c144ade01f1f426ae12cab8856d4e54fcc68653ffb5'}
+  - {seq: 44, filename: KR4k0078_044.yaml, hash: 'sha256:e60fbd4818641ee9d87f2efbe3bcb341dbd0f618116373e2a9ef771e867cbd66'}
+  - {seq: 45, filename: KR4k0078_045.yaml, hash: 'sha256:d20ccb9db27fef4e60e0c7d44a0e0cc3f9095469dd2c7bbeca9493002ca297c1'}
+  - {seq: 46, filename: KR4k0078_046.yaml, hash: 'sha256:b7fef215aeb72b6fa7eca7303d803c623e49f4965f939f822c1e24ee21cc12fc'}
+  - {seq: 47, filename: KR4k0078_047.yaml, hash: 'sha256:da46b70b8869ca49a41e203f3e7fe735bb1a1c897774550e3943e9c987f3a7ee'}
+  - {seq: 48, filename: KR4k0078_048.yaml, hash: 'sha256:e642b408d9b4f7285193ca14c2e0cfdd2c6627548bf97e2ccf58974d766ea595'}
+  - {seq: 49, filename: KR4k0078_049.yaml, hash: 'sha256:b3ff76ebb4d13d5c45b3b491eb3731e3f31f20b36f6e50d54d65e0c1a6dd057e'}
+  - {seq: 50, filename: KR4k0078_050.yaml, hash: 'sha256:e987f3b0ba5dff9d2696573b61f6f6932f0973e9dd47fc4049cbc7aea2b2e65b'}
+  - {seq: 51, filename: KR4k0078_051.yaml, hash: 'sha256:5ef3191791e89c347d0a7f38298345b87a5e1dd55dffe72d4bb1e9e50aa71b85'}
+  - {seq: 52, filename: KR4k0078_052.yaml, hash: 'sha256:9053ce07e7b3206d698ef3a1c3fe393b60e7ddac79b146a45fefce7b0954b5c1'}
+  - {seq: 53, filename: KR4k0078_053.yaml, hash: 'sha256:a4efd0c2bc21a445dede41f1e057e2d7c4996b4455d1b92d8db908358e49c7b1'}
+  - {seq: 54, filename: KR4k0078_054.yaml, hash: 'sha256:8ca468fde6cfc25114ea8a7196048d1807c9273ba2dd7b8ee2e0de681ee6d512'}
+  - {seq: 55, filename: KR4k0078_055.yaml, hash: 'sha256:5da9ec59c77e52bdcb0bddffe38d362f6b5c42e4bdf09b052d5b3cf19a2d93e7'}
+  - {seq: 56, filename: KR4k0078_056.yaml, hash: 'sha256:5f03ac451a3c551aba59c74cda79e093c33e8d92b17225260d0ca0a924c9404d'}
+  - {seq: 57, filename: KR4k0078_057.yaml, hash: 'sha256:d4a696ad9a96a4a2fdc4097962cfcf11752c806923b023ff4234e9f8766a4c02'}
+  - {seq: 58, filename: KR4k0078_058.yaml, hash: 'sha256:1a1ff2e3af808dd6ba8ffcc4e7550a42ded25fea390c6beaf7cc17efe3590620'}
+  - {seq: 59, filename: KR4k0078_059.yaml, hash: 'sha256:e509612dd3210d40f13b6e61dd38e24ad4090fa1de01de7077357b12eb14f2bf'}
+  - {seq: 60, filename: KR4k0078_060.yaml, hash: 'sha256:e5c3aa3ce80c1096ad2283c37b703c31ddc3ee190731f149bdb4c2c6200a539f'}
+  - {seq: 61, filename: KR4k0078_061.yaml, hash: 'sha256:6c6f97865bec9f1fa2d827e7a261094d6cce2c72478d3d5b88e3fc8f8099f573'}
+  - {seq: 62, filename: KR4k0078_062.yaml, hash: 'sha256:21c6e3b502eb4e2036d67cf4efc284147f69786b72f2b1a0fc8f3b160dd2bf99'}
+  - {seq: 63, filename: KR4k0078_063.yaml, hash: 'sha256:a52c55dab48581a359f018302ca790a0d3da5cde068303792912051bcd9cf097'}
+  - {seq: 64, filename: KR4k0078_064.yaml, hash: 'sha256:19871e13e6dec71b19319b9e3335cca9af78a582321c529a9bc037ff81c7aecf'}
+  - {seq: 65, filename: KR4k0078_065.yaml, hash: 'sha256:d7a48c81005d20b924766c9b384938481d3a11a0baa2c67159b1687c63c47c41'}
+  - {seq: 66, filename: KR4k0078_066.yaml, hash: 'sha256:ff448d86ce2171d0103be810d956bf7544cde944802d10be5afe1faa39737585'}
+  - {seq: 67, filename: KR4k0078_067.yaml, hash: 'sha256:26f34d9c82cc49a042cc200e003efa91aa34fdb34bec9aa4fb0a47cd1a6069c7'}
+  - {seq: 68, filename: KR4k0078_068.yaml, hash: 'sha256:5391f37dc5ae14053e23e49cbcc453989710f6de7f825d745e919a493f8a5b96'}
+  - {seq: 69, filename: KR4k0078_069.yaml, hash: 'sha256:c3e7c5c94c757d3f52164b554367941c91630aac81557e202a955ee3203d14ba'}
+  - {seq: 70, filename: KR4k0078_070.yaml, hash: 'sha256:c4ea569ef168d156980bfa2e377d256930b7366fc28e3927db09a0ebbfed251b'}
+  - {seq: 71, filename: KR4k0078_071.yaml, hash: 'sha256:c3bbadccbaad8fe4cfe9bae159b92a59f90f340d9a007c32bd14535fe6916f68'}
+  - {seq: 72, filename: KR4k0078_072.yaml, hash: 'sha256:dbef7f93724ae6de7dcf4b2e425c47b4710d6c1bde90954676b7fa103bdb0d4a'}
+  - {seq: 73, filename: KR4k0078_073.yaml, hash: 'sha256:9b67e1f22abbc412cddb818d4dc8bac383b87fcfe0c30616396dc692afa14ec2'}
+  - {seq: 74, filename: KR4k0078_074.yaml, hash: 'sha256:5fbd257b823bb105f59e952e351fb9e2b77592e7571e2ea1233889c2046262ee'}
+  - {seq: 75, filename: KR4k0078_075.yaml, hash: 'sha256:99b368c11193985891a86c81135825506c0c06a630836d0e8db490583e5fc1a3'}
+  - {seq: 76, filename: KR4k0078_076.yaml, hash: 'sha256:9507dbb120f1eaac514ebb5919c8907c0652eb3c0b11919920d8015485612e0d'}
+  - {seq: 77, filename: KR4k0078_077.yaml, hash: 'sha256:5b438f08555ade7c18a82f43c96ca7387d3fded4806c642b82dd216eea2da5da'}
+  - {seq: 78, filename: KR4k0078_078.yaml, hash: 'sha256:aa853b0c16566c6853ad56f1a8f8271b04c910717c6e0713c48ec3090a7c8096'}
+  - {seq: 79, filename: KR4k0078_079.yaml, hash: 'sha256:1d5ff0a8d22a2ea271033b1bbf1b2a911331f77f9a2c21440181ef4f00b5500e'}
+  - {seq: 80, filename: KR4k0078_080.yaml, hash: 'sha256:138c430800b9dc411e128e01e1203df9fe33c9baefe12a9be4141ad700a72a3b'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR4k0078_000.markers.yaml, hash: 'sha256:4dd483b7d63797519fabeea5d0ccd5bcc4aa59a7d06a2ad3172acd3b7be75f11'}
+  - {seq: 1, role: markers, filename: assets/KR4k0078_001.markers.yaml, hash: 'sha256:e7a409972d1c5978beef1bff4892fca2a7e510dca8614ad8851c5f3c5e6cdf4b'}
+  - {seq: 2, role: markers, filename: assets/KR4k0078_002.markers.yaml, hash: 'sha256:a92eb3e0af9983bd19d3161724cc3d37fef7fe5cfc32191c02e72e89b8aacdfb'}
+  - {seq: 3, role: markers, filename: assets/KR4k0078_003.markers.yaml, hash: 'sha256:2629a9a236656bc024d1f6c858e67717b225d0f90268f7af1e41555855df5efa'}
+  - {seq: 4, role: markers, filename: assets/KR4k0078_004.markers.yaml, hash: 'sha256:f8895ee0166ceef6f731523a867bd640e6627f74fae6c1cf09fc1517d44f94cd'}
+  - {seq: 5, role: markers, filename: assets/KR4k0078_005.markers.yaml, hash: 'sha256:66f6ff58965b08597b0b1912038126c19d93febbfc3b9c26e61e9c3d5f652a43'}
+  - {seq: 6, role: markers, filename: assets/KR4k0078_006.markers.yaml, hash: 'sha256:5aedf58b992f95475ca77fd97bf38e48cc368aa25345df348055113c1f6cd5f3'}
+  - {seq: 7, role: markers, filename: assets/KR4k0078_007.markers.yaml, hash: 'sha256:6a57084d24f4c9c3d311c3a86a807cc85bd458c9a01a67de95b5137a421f644b'}
+  - {seq: 8, role: markers, filename: assets/KR4k0078_008.markers.yaml, hash: 'sha256:b629fe5e83e5e45d881c7664b8a755ab6212d8582e7b8cfe49677ddb5b9d0704'}
+  - {seq: 9, role: markers, filename: assets/KR4k0078_009.markers.yaml, hash: 'sha256:7649f825477122daecbf4aa2dcc8de5af4ddd297ca2ef3415cdcddb5d369cf77'}
+  - {seq: 10, role: markers, filename: assets/KR4k0078_010.markers.yaml, hash: 'sha256:5dd24ce438fd49340bbb32742c1568cac7e123c92865626bf6590fd461db44c1'}
+  - {seq: 11, role: markers, filename: assets/KR4k0078_011.markers.yaml, hash: 'sha256:ec499fe9f64c62ea6942b3c1b3979915caf4fc87ac0cc5ea47bfebc21b56ba49'}
+  - {seq: 12, role: markers, filename: assets/KR4k0078_012.markers.yaml, hash: 'sha256:dd1261c7d8fae582e6bd2ace209f2fc53b8c8d82625395bea840b5a0d8e89981'}
+  - {seq: 13, role: markers, filename: assets/KR4k0078_013.markers.yaml, hash: 'sha256:abcd1b898355a9182d4ff7d20c52265fc3baefa08f6d1a24b727ee99bb9175fc'}
+  - {seq: 14, role: markers, filename: assets/KR4k0078_014.markers.yaml, hash: 'sha256:ca1b22271505e455239a3bb26d26ba1ec23c35ce0075eb5ba41515b28a38ca04'}
+  - {seq: 15, role: markers, filename: assets/KR4k0078_015.markers.yaml, hash: 'sha256:2c7fca32fd82fda66e3a1662e7c465996a3f32df8ef938cab34cdc4c398fa022'}
+  - {seq: 16, role: markers, filename: assets/KR4k0078_016.markers.yaml, hash: 'sha256:1f978bfcd3ff421b78692814d0bc3ed4ff59949c415bf3973cffceb667cee6fb'}
+  - {seq: 17, role: markers, filename: assets/KR4k0078_017.markers.yaml, hash: 'sha256:eb90c9eb49f03f4b15799ece7eec064c9b97690c83f4c0039f61c2d704a8a7a6'}
+  - {seq: 18, role: markers, filename: assets/KR4k0078_018.markers.yaml, hash: 'sha256:79c39cb8be7612c26819f6033e0e39297188c3fe6a33c57ae362d85ea68e22b4'}
+  - {seq: 19, role: markers, filename: assets/KR4k0078_019.markers.yaml, hash: 'sha256:fc0d83f1791c8055d76602ee68b1ba076882d31caa53386f4255b8e2a695d34c'}
+  - {seq: 20, role: markers, filename: assets/KR4k0078_020.markers.yaml, hash: 'sha256:2c07de79c5233513c5774cc65ed69d63315b1f2b63bac41142a9933d27752654'}
+  - {seq: 21, role: markers, filename: assets/KR4k0078_021.markers.yaml, hash: 'sha256:5fa7ece45841e5560814d007a9d7d6a6a766208544e5e9c262ac1739e9d496ba'}
+  - {seq: 22, role: markers, filename: assets/KR4k0078_022.markers.yaml, hash: 'sha256:4952d164e9608062c09bed59b1ee8a7e04701716bb7cb5a3db643c610a77c8d1'}
+  - {seq: 23, role: markers, filename: assets/KR4k0078_023.markers.yaml, hash: 'sha256:9c7beb15d9e911ccd7444422e400a14ebae645f7be271c2a611d73c22b845af8'}
+  - {seq: 24, role: markers, filename: assets/KR4k0078_024.markers.yaml, hash: 'sha256:857032a46c597f4c4a9abe55aa98a1bf69aec4922a8f848098dd669fdeffbee2'}
+  - {seq: 25, role: markers, filename: assets/KR4k0078_025.markers.yaml, hash: 'sha256:2114ae5919d6de3f911de720e85286a383336aad741cf15834958f110d52a969'}
+  - {seq: 26, role: markers, filename: assets/KR4k0078_026.markers.yaml, hash: 'sha256:b3fd87cb449434001a0434c177d7ea2a0940bac716166b66c25a8743c1daeb69'}
+  - {seq: 27, role: markers, filename: assets/KR4k0078_027.markers.yaml, hash: 'sha256:542b51b7d1977e19c4e36cc363519dfb903c20ea8a239441127be1438fdff10c'}
+  - {seq: 28, role: markers, filename: assets/KR4k0078_028.markers.yaml, hash: 'sha256:348003b386838fc0276c4ffbb3e418dbe356ee14906f2cb4549ce46af0d67542'}
+  - {seq: 29, role: markers, filename: assets/KR4k0078_029.markers.yaml, hash: 'sha256:40b3fc87e31fa9366541a599ed7b9c916e9e7b996127d68eef2d340400cefb76'}
+  - {seq: 30, role: markers, filename: assets/KR4k0078_030.markers.yaml, hash: 'sha256:7e82464e7b3d41ab9cc49921031477011c2268fd9fd039b00183988cdcdaff37'}
+  - {seq: 31, role: markers, filename: assets/KR4k0078_031.markers.yaml, hash: 'sha256:2535aff5df6358c0b0ede66f6e21705daf563b6bc5fc117bd2adbeaa92b39981'}
+  - {seq: 32, role: markers, filename: assets/KR4k0078_032.markers.yaml, hash: 'sha256:300514d08aa9b1ceeee7921554e3620a27d837ba0ed9416cc7fd556432dd2cd2'}
+  - {seq: 33, role: markers, filename: assets/KR4k0078_033.markers.yaml, hash: 'sha256:d374974b5e37999f0d182992a51df0e17e96d7533f6dd29c16522c63156edefa'}
+  - {seq: 34, role: markers, filename: assets/KR4k0078_034.markers.yaml, hash: 'sha256:639667fe0471fc56ba8e35d6fe1f66bdd2570d02b1b2a192a68925408402927b'}
+  - {seq: 35, role: markers, filename: assets/KR4k0078_035.markers.yaml, hash: 'sha256:869ee7ada8047a9fc3483336271f38b1d0f69d27ef8914084a10b700cf7dc982'}
+  - {seq: 36, role: markers, filename: assets/KR4k0078_036.markers.yaml, hash: 'sha256:309e10160545d86ef5ae962d037a12aaf0a4dd180380d57db4782ebf34d0c54c'}
+  - {seq: 37, role: markers, filename: assets/KR4k0078_037.markers.yaml, hash: 'sha256:2973f26a70db6a45faf1c2b2b9b79f72d11de28596f212243601f1eda6d1f13c'}
+  - {seq: 38, role: markers, filename: assets/KR4k0078_038.markers.yaml, hash: 'sha256:1667cb5a51e188149143f8689b988c7d93095fbcbd4d73b28fff1910f71af87c'}
+  - {seq: 39, role: markers, filename: assets/KR4k0078_039.markers.yaml, hash: 'sha256:467154a9171485e2e7397a6837862fafbc36fddea036422a117ea4134fa6bf57'}
+  - {seq: 40, role: markers, filename: assets/KR4k0078_040.markers.yaml, hash: 'sha256:98ae5f2bac866ae6a7ca294404c8d7ebf7c00adff53ee334b34fecb93e665fab'}
+  - {seq: 41, role: markers, filename: assets/KR4k0078_041.markers.yaml, hash: 'sha256:eb5a6806e701e036fe2373afbb7eb12ded78fc9ea59ff999f9cdf2dc7eb84b54'}
+  - {seq: 42, role: markers, filename: assets/KR4k0078_042.markers.yaml, hash: 'sha256:b9ebef583acee82243616891e9141b3500b02cdd954416697c451d913526ab1e'}
+  - {seq: 43, role: markers, filename: assets/KR4k0078_043.markers.yaml, hash: 'sha256:5d5329bddbb43e03c792a34a1f6d312c41e5952d36edaa5f4c2cde0489616786'}
+  - {seq: 44, role: markers, filename: assets/KR4k0078_044.markers.yaml, hash: 'sha256:b3987b901e4cbeddd36e21a02de09cdb34665507f3235353842f662fd6d2b109'}
+  - {seq: 45, role: markers, filename: assets/KR4k0078_045.markers.yaml, hash: 'sha256:6ba09520127ff355a2a2f716a938c99f0f9833038c11bfb93b3f4a70443b76ce'}
+  - {seq: 46, role: markers, filename: assets/KR4k0078_046.markers.yaml, hash: 'sha256:da3efcf4dcdccad029c369112eaa4e741906d332a827a7f6c1aaea4d85372374'}
+  - {seq: 47, role: markers, filename: assets/KR4k0078_047.markers.yaml, hash: 'sha256:3532e56e6a670f5e3ca0d85aef35603c4abdbf0a94f5eace9fc3b4bb9ddb1c3b'}
+  - {seq: 48, role: markers, filename: assets/KR4k0078_048.markers.yaml, hash: 'sha256:8a88cd73c1f5a9f8d41f1b87abd308b74d122d635919aa5b54773ed18e7b3fc5'}
+  - {seq: 49, role: markers, filename: assets/KR4k0078_049.markers.yaml, hash: 'sha256:c38bec140fbef589baf3f184d01a17a0aca25bee0bc4449fbd264424d320e5a7'}
+  - {seq: 50, role: markers, filename: assets/KR4k0078_050.markers.yaml, hash: 'sha256:0b56eaaf48effc433c7baea40e120323bbe3a30ae53fe65e49e67449af3f2337'}
+  - {seq: 51, role: markers, filename: assets/KR4k0078_051.markers.yaml, hash: 'sha256:6db21fd24d2985382f208286534bf8e987059cff5bd6aa6d46ec12a625782e1a'}
+  - {seq: 52, role: markers, filename: assets/KR4k0078_052.markers.yaml, hash: 'sha256:2d8d5af3793a4e35fc2dcf2a5c244471dcad29e230e704666473ccb46e2bb6b9'}
+  - {seq: 53, role: markers, filename: assets/KR4k0078_053.markers.yaml, hash: 'sha256:bfd38bad0ed5ded1c4750dd14abbf9b34ddf6e1444c3d61fce63cf36e9dade73'}
+  - {seq: 54, role: markers, filename: assets/KR4k0078_054.markers.yaml, hash: 'sha256:79aaa9b7b63623c4e198d263d0b28a118161e420422107f1dd965b98a5069309'}
+  - {seq: 55, role: markers, filename: assets/KR4k0078_055.markers.yaml, hash: 'sha256:33ef53c4c5bd4c64678579480fa6afe113d8e4dcbd677f310416bc9479b7d6d9'}
+  - {seq: 56, role: markers, filename: assets/KR4k0078_056.markers.yaml, hash: 'sha256:e1737239e5176789ba7927c554d59acc1a43931dc26355638ca52cc42b26e3d8'}
+  - {seq: 57, role: markers, filename: assets/KR4k0078_057.markers.yaml, hash: 'sha256:61621951631095957943aaeb423a1eff24bc06b84e3a588b710051c27f7ba4df'}
+  - {seq: 58, role: markers, filename: assets/KR4k0078_058.markers.yaml, hash: 'sha256:ba8ea4208316d4ec6c316db7fc578c9cc5887de3ff18dc08af11020e9d34ced7'}
+  - {seq: 59, role: markers, filename: assets/KR4k0078_059.markers.yaml, hash: 'sha256:f1ecc66c7a99921477df6853ede88c3adfcfa9d12087d9178fb28c096d820ded'}
+  - {seq: 60, role: markers, filename: assets/KR4k0078_060.markers.yaml, hash: 'sha256:e6bdbb32c9acb24b633c010c97aa6b83db8466576354aebbc35ccbd23a05ba44'}
+  - {seq: 61, role: markers, filename: assets/KR4k0078_061.markers.yaml, hash: 'sha256:d1662005a4d06a092f4fcd057c4f9f6535d60bccee8df277e2c7403530907304'}
+  - {seq: 62, role: markers, filename: assets/KR4k0078_062.markers.yaml, hash: 'sha256:492c57145a742ce3b90bd3c38eb6c16ae5b63bddde05a53f7325b6d6fdff204c'}
+  - {seq: 63, role: markers, filename: assets/KR4k0078_063.markers.yaml, hash: 'sha256:481a3ae227e9e918272583ead8802083b321028d17c5f8324a653505d4b5a044'}
+  - {seq: 64, role: markers, filename: assets/KR4k0078_064.markers.yaml, hash: 'sha256:d6de91edcaf32b6397a5b4df4b2460e05c2b4d8975fd66b4b3f67ef1007c2bca'}
+  - {seq: 65, role: markers, filename: assets/KR4k0078_065.markers.yaml, hash: 'sha256:18345b5094c37496e11a38e64651fb51d13d5c7ae25082ad57bdf98f02911c9d'}
+  - {seq: 66, role: markers, filename: assets/KR4k0078_066.markers.yaml, hash: 'sha256:609cc6d623e590b50762669b02177731b0fb810f2940d1746579c440fc0576e5'}
+  - {seq: 67, role: markers, filename: assets/KR4k0078_067.markers.yaml, hash: 'sha256:786ea7bbacea24f00f7d973b91838b2fd60b8e0fffe45acf4916942d4bc25a9d'}
+  - {seq: 68, role: markers, filename: assets/KR4k0078_068.markers.yaml, hash: 'sha256:c0aa25bb2a1bcb0dab222f735d882792561eda1f8b6bc86ccee4ddd4e70cf80f'}
+  - {seq: 69, role: markers, filename: assets/KR4k0078_069.markers.yaml, hash: 'sha256:d093a1c3ae01715afed9a01a8696b683244dfa553a9bb5564db43528388a5c1a'}
+  - {seq: 70, role: markers, filename: assets/KR4k0078_070.markers.yaml, hash: 'sha256:c2a3b5e61666e709e260007210ee78c8adef36a1be670422ad785b9efbbeb461'}
+  - {seq: 71, role: markers, filename: assets/KR4k0078_071.markers.yaml, hash: 'sha256:d6f9592dbb3b8b5c4f256dfa03c73688b06fc2e2d330912cfa789a025211f8b7'}
+  - {seq: 72, role: markers, filename: assets/KR4k0078_072.markers.yaml, hash: 'sha256:7870720e76f391f744d8b59f7d539e061a3cc47cebb29d42b806ba4e269b54c3'}
+  - {seq: 73, role: markers, filename: assets/KR4k0078_073.markers.yaml, hash: 'sha256:bf10010131efc2925b1eea9ddef9d192de780a7626ecbb889b79a820c104a2d0'}
+  - {seq: 74, role: markers, filename: assets/KR4k0078_074.markers.yaml, hash: 'sha256:6f4dfc500fd79da841e9e57fae65bf45327955adff4a36ecefd4838a49c22424'}
+  - {seq: 75, role: markers, filename: assets/KR4k0078_075.markers.yaml, hash: 'sha256:a43616a50b6fe05deb42de4958ed306c80b3ac43aa726be767704b0d8a99c812'}
+  - {seq: 76, role: markers, filename: assets/KR4k0078_076.markers.yaml, hash: 'sha256:b60a0f8fd126fbc15f6affacb4b5c8918ba6cc840e34b164d65458e0f984d29c'}
+  - {seq: 77, role: markers, filename: assets/KR4k0078_077.markers.yaml, hash: 'sha256:a42c8f637b95307ed5654ce5da2023c4fe2183f3d9342571b01e6b55bfbc51e2'}
+  - {seq: 78, role: markers, filename: assets/KR4k0078_078.markers.yaml, hash: 'sha256:f4658ee99c9a3ac54449069dc302ef03ae93350f3fc176f0d0cb099250bbc71f'}
+  - {seq: 79, role: markers, filename: assets/KR4k0078_079.markers.yaml, hash: 'sha256:c3e2b74d4f917072758a68dfee08ef0f15eefadec8601858645ebf954773cc7b'}
+  - {seq: 80, role: markers, filename: assets/KR4k0078_080.markers.yaml, hash: 'sha256:d86ae38bab5f7a6b0af71b6fe8c37ae2db719050fa9b3ce687af65cc5655c447'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR4k0078_kf_000-h.1
+    span:
+    - body
+    - 0
+    - 933
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR4k0078_kf_001-h.1
+    span:
+    - body
+    - 0
+    - 2552
+  label: 第一回元順帝荒淫失政
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR4k0078_kf_002-h.1
+    span:
+    - body
+    - 0
+    - 1900
+  label: 第二回開浚河毀拆民房
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR4k0078_kf_003-h.1
+    span:
+    - body
+    - 0
+    - 1685
+  label: 第三回專朝政群奸致亂
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR4k0078_kf_004-h.1
+    span:
+    - body
+    - 0
+    - 1861
+  label: 第四回真明主應瑞濠梁
+  type: section
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR4k0078_kf_005-h.1
+    span:
+    - body
+    - 0
+    - 2505
+  label: 第五回衆牧童成群聚會
+  type: section
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR4k0078_kf_006-h.1
+    span:
+    - body
+    - 0
+    - 1932
+  label: 第六回伽藍殿暗卜行藏
+  type: section
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR4k0078_kf_007-h.1
+    span:
+    - body
+    - 0
+    - 1798
+  label: 第七回販烏梅風留龍駕
+  type: section
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR4k0078_kf_008-h.1
+    span:
+    - body
+    - 0
+    - 1430
+  label: 第八回郭光卿起義滁陽
+  type: section
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR4k0078_kf_009-h.1
+    span:
+    - body
+    - 0
+    - 1677
+  label: 第九回訪徐達禮賢下士
+  type: section
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR4k0078_kf_010-h.1
+    span:
+    - body
+    - 0
+    - 1766
+  label: 第十回定滁州神武威揚
+  type: section
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR4k0078_kf_011-h.1
+    span:
+    - body
+    - 0
+    - 1760
+  label: 第十一回興隆會吳禎保駕
+  type: section
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR4k0078_kf_012-h.1
+    span:
+    - body
+    - 0
+    - 1827
+  label: 第十二回孫德崖計敗身亡
+  type: section
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR4k0078_kf_013-h.1
+    span:
+    - body
+    - 0
+    - 1952
+  label: 第十三回牛渚渡元兵大敗
+  type: section
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR4k0078_kf_014-h.1
+    span:
+    - body
+    - 0
+    - 1559
+  label: 第十四回常遇春採石擒王
+  type: section
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR4k0078_kf_015-h.1
+    span:
+    - body
+    - 0
+    - 1989
+  label: 第十五回陳也先投降行刺
+  type: section
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR4k0078_kf_016-h.1
+    span:
+    - body
+    - 0
+    - 1902
+  label: 第十六回定金陵黎庶安康
+  type: section
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR4k0078_kf_017-h.1
+    span:
+    - body
+    - 0
+    - 1981
+  label: 第十七回古佛寺周顛指示
+  type: section
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR4k0078_kf_018-h.1
+    span:
+    - body
+    - 0
+    - 1476
+  label: 第十八回劉伯溫法伏猿降
+  type: section
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR4k0078_kf_019-h.1
+    span:
+    - body
+    - 0
+    - 1968
+  label: 第十九回應徵聘任人虛己
+  type: section
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR4k0078_kf_020-h.1
+    span:
+    - body
+    - 0
+    - 1843
+  label: 第二十回棟梁材同佐賢良
+  type: section
+  level: 1
+- ref:
+    seq: 21
+    marker_id: KR4k0078_kf_021-h.1
+    span:
+    - body
+    - 0
+    - 1987
+  label: 第二十一回王參軍生擒士德
+  type: section
+  level: 1
+- ref:
+    seq: 22
+    marker_id: KR4k0078_kf_022-h.1
+    span:
+    - body
+    - 0
+    - 1959
+  label: 第二十二回徐元帥被困牛塘
+  type: section
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR4k0078_kf_023-h.1
+    span:
+    - body
+    - 0
+    - 1905
+  label: 第二十三回郭先鋒活捉吳將
+  type: section
+  level: 1
+- ref:
+    seq: 24
+    marker_id: KR4k0078_kf_024-h.1
+    span:
+    - body
+    - 0
+    - 1865
+  label: 第二十四回趙打虎險受災殃
+  type: section
+  level: 1
+- ref:
+    seq: 25
+    marker_id: KR4k0078_kf_025-h.1
+    span:
+    - body
+    - 0
+    - 2070
+  label: 第二十五回張德勝甯國大戰
+  type: section
+  level: 1
+- ref:
+    seq: 26
+    marker_id: KR4k0078_kf_026-h.1
+    span:
+    - body
+    - 0
+    - 2078
+  label: 第二十六回釋亮祖望風歸降
+  type: section
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR4k0078_kf_027-h.1
+    span:
+    - body
+    - 0
+    - 1945
+  label: 第二十七回取樊嶺招賢納士
+  type: section
+  level: 1
+- ref:
+    seq: 28
+    marker_id: KR4k0078_kf_028-h.1
+    span:
+    - body
+    - 0
+    - 2148
+  label: 第二十八回誅壽輝友諒稱王
+  type: section
+  level: 1
+- ref:
+    seq: 29
+    marker_id: KR4k0078_kf_029-h.1
+    span:
+    - body
+    - 0
+    - 2213
+  label: 第二十九回太平城花雲死節
+  type: section
+  level: 1
+- ref:
+    seq: 30
+    marker_id: KR4k0078_kf_030-h.1
+    span:
+    - body
+    - 0
+    - 2207
+  label: 第三十回康茂才夜換橋梁
+  type: section
+  level: 1
+- ref:
+    seq: 31
+    marker_id: KR4k0078_kf_031-h.1
+    span:
+    - body
+    - 0
+    - 1844
+  label: 第三十一回不惹庵太祖留句
+  type: section
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR4k0078_kf_032-h.1
+    span:
+    - body
+    - 0
+    - 2163
+  label: 第三十二回張金箔法顯街坊
+  type: section
+  level: 1
+- ref:
+    seq: 33
+    marker_id: KR4k0078_kf_033-h.1
+    span:
+    - body
+    - 0
+    - 1607
+  label: 第三十三回胡大海被刺殞命
+  type: section
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR4k0078_kf_034-h.1
+    span:
+    - body
+    - 0
+    - 2553
+  label: 第三十四回花雲親義保兒郎
+  type: section
+  level: 1
+- ref:
+    seq: 35
+    marker_id: KR4k0078_kf_035-h.1
+    span:
+    - body
+    - 0
+    - 2114
+  label: 第三十五回朱文正南昌固守
+  type: section
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR4k0078_kf_036-h.1
+    span:
+    - body
+    - 0
+    - 1922
+  label: 第三十六回韓成將義死鄱陽
+  type: section
+  level: 1
+- ref:
+    seq: 37
+    marker_id: KR4k0078_kf_037-h.1
+    span:
+    - body
+    - 0
+    - 1870
+  label: 第三十七回丁普郎假投友諒
+  type: section
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR4k0078_kf_038-h.1
+    span:
+    - body
+    - 0
+    - 1980
+  label: 第三十八回遣四將埋伏禁江
+  type: section
+  level: 1
+- ref:
+    seq: 39
+    marker_id: KR4k0078_kf_039-h.1
+    span:
+    - body
+    - 0
+    - 2282
+  label: 第三十九回陳友諒鄱陽大戰
+  type: section
+  level: 1
+- ref:
+    seq: 40
+    marker_id: KR4k0078_kf_040-h.1
+    span:
+    - body
+    - 0
+    - 3604
+  label: 第四十回歸德侯草表投降
+  type: section
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR4k0078_kf_041-h.1
+    span:
+    - body
+    - 0
+    - 2246
+  label: 第四十一回熊天瑞受降複叛
+  type: section
+  level: 1
+- ref:
+    seq: 42
+    marker_id: KR4k0078_kf_042-h.1
+    span:
+    - body
+    - 0
+    - 2168
+  label: 第四十二回朱亮祖魂返天堂
+  type: section
+  level: 1
+- ref:
+    seq: 43
+    marker_id: KR4k0078_kf_043-h.1
+    span:
+    - body
+    - 0
+    - 2087
+  label: 第四十三回損大將日現黑子
+  type: section
+  level: 1
+- ref:
+    seq: 44
+    marker_id: KR4k0078_kf_044-h.1
+    span:
+    - body
+    - 0
+    - 2091
+  label: 第四十四回常遇春收伏荊襄
+  type: section
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR4k0078_kf_045-h.1
+    span:
+    - body
+    - 0
+    - 2038
+  label: 第四十五回擊登聞斷明冤枉
+  type: section
+  level: 1
+- ref:
+    seq: 46
+    marker_id: KR4k0078_kf_046-h.1
+    span:
+    - body
+    - 0
+    - 2169
+  label: 第四十六回幸濠州共沫恩光
+  type: section
+  level: 1
+- ref:
+    seq: 47
+    marker_id: KR4k0078_kf_047-h.1
+    span:
+    - body
+    - 0
+    - 2138
+  label: 第四十七回薛將軍生擒周將
+  type: section
+  level: 1
+- ref:
+    seq: 48
+    marker_id: KR4k0078_kf_048-h.1
+    span:
+    - body
+    - 0
+    - 2283
+  label: 第四十八回殺巡哨假擊鑼梆
+  type: section
+  level: 1
+- ref:
+    seq: 49
+    marker_id: KR4k0078_kf_049-h.1
+    span:
+    - body
+    - 0
+    - 2171
+  label: 第四十九回張士誠被圍西脫
+  type: section
+  level: 1
+- ref:
+    seq: 50
+    marker_id: KR4k0078_kf_050-h.1
+    span:
+    - body
+    - 0
+    - 2180
+  label: 第五十回弄妖法虎豹豺狼
+  type: section
+  level: 1
+- ref:
+    seq: 51
+    marker_id: KR4k0078_kf_051-h.1
+    span:
+    - body
+    - 0
+    - 2042
+  label: 第五十一回朱亮祖連剿六叛
+  type: section
+  level: 1
+- ref:
+    seq: 52
+    marker_id: KR4k0078_kf_052-h.1
+    span:
+    - body
+    - 0
+    - 1820
+  label: 第五十二回潘原明獻策來降
+  type: section
+  level: 1
+- ref:
+    seq: 53
+    marker_id: KR4k0078_kf_053-h.1
+    span:
+    - body
+    - 0
+    - 2125
+  label: 第五十三回連環敵徐達用計
+  type: section
+  level: 1
+- ref:
+    seq: 54
+    marker_id: KR4k0078_kf_054-h.1
+    span:
+    - body
+    - 0
+    - 2112
+  label: 第五十四回俞通海削平太倉
+  type: section
+  level: 1
+- ref:
+    seq: 55
+    marker_id: KR4k0078_kf_055-h.1
+    span:
+    - body
+    - 0
+    - 1803
+  label: 第五十五回張豹排八門陣法
+  type: section
+  level: 1
+- ref:
+    seq: 56
+    marker_id: KR4k0078_kf_056-h.1
+    span:
+    - body
+    - 0
+    - 2078
+  label: 第五十六回二城隍夢告行藏
+  type: section
+  level: 1
+- ref:
+    seq: 57
+    marker_id: KR4k0078_kf_057-h.1
+    span:
+    - body
+    - 0
+    - 2142
+  label: 第五十七回耿炳文殺賊祭父
+  type: section
+  level: 1
+- ref:
+    seq: 58
+    marker_id: KR4k0078_kf_058-h.1
+    span:
+    - body
+    - 0
+    - 2135
+  label: 第五十八回熊參政捷奏封章
+  type: section
+  level: 1
+- ref:
+    seq: 59
+    marker_id: KR4k0078_kf_059-h.1
+    span:
+    - body
+    - 0
+    - 2246
+  label: 第五十九回破姑蘇士誠殞命
+  type: section
+  level: 1
+- ref:
+    seq: 60
+    marker_id: KR4k0078_kf_060-h.1
+    span:
+    - body
+    - 0
+    - 2117
+  label: 第六十回啞鍾鳴瘋僧顛狂
+  type: section
+  level: 1
+- ref:
+    seq: 61
+    marker_id: KR4k0078_kf_061-h.1
+    span:
+    - body
+    - 0
+    - 1920
+  label: 第六十一回順天心位登大寶
+  type: section
+  level: 1
+- ref:
+    seq: 62
+    marker_id: KR4k0078_kf_062-h.1
+    span:
+    - body
+    - 0
+    - 1468
+  label: 第六十二回方國珍遁入西洋
+  type: section
+  level: 1
+- ref:
+    seq: 63
+    marker_id: KR4k0078_kf_063-h.1
+    span:
+    - body
+    - 0
+    - 2204
+  label: 第六十三回征福建友定受戮
+  type: section
+  level: 1
+- ref:
+    seq: 64
+    marker_id: KR4k0078_kf_064-h.1
+    span:
+    - body
+    - 0
+    - 2173
+  label: 第六十四回破元兵順取汴梁
+  type: section
+  level: 1
+- ref:
+    seq: 65
+    marker_id: KR4k0078_kf_065-h.1
+    span:
+    - body
+    - 0
+    - 2103
+  label: 第六十五回攻河北大梁納款
+  type: section
+  level: 1
+- ref:
+    seq: 66
+    marker_id: KR4k0078_kf_066-h.1
+    span:
+    - body
+    - 0
+    - 2071
+  label: 第六十六回克廣西劍戟輝煌
+  type: section
+  level: 1
+- ref:
+    seq: 67
+    marker_id: KR4k0078_kf_067-h.1
+    span:
+    - body
+    - 0
+    - 2131
+  label: 第六十七回元宮中狐狸自獻
+  type: section
+  level: 1
+- ref:
+    seq: 68
+    marker_id: KR4k0078_kf_068-h.1
+    span:
+    - body
+    - 0
+    - 2183
+  label: 第六十八回燕京破順帝出亡
+  type: section
+  level: 1
+- ref:
+    seq: 69
+    marker_id: KR4k0078_kf_069-h.1
+    span:
+    - body
+    - 0
+    - 2357
+  label: 第六十九回豁鼻馬裏應外合
+  type: section
+  level: 1
+- ref:
+    seq: 70
+    marker_id: KR4k0078_kf_070-h.1
+    span:
+    - body
+    - 0
+    - 2323
+  label: 第七十回追元兵直出咸陽
+  type: section
+  level: 1
+- ref:
+    seq: 71
+    marker_id: KR4k0078_kf_071-h.1
+    span:
+    - body
+    - 0
+    - 2304
+  label: 第七十一回常遇春柳河棄世
+  type: section
+  level: 1
+- ref:
+    seq: 72
+    marker_id: KR4k0078_kf_072-h.1
+    span:
+    - body
+    - 0
+    - 2221
+  label: 第七十二回高麗國進表頌揚
+  type: section
+  level: 1
+- ref:
+    seq: 73
+    marker_id: KR4k0078_kf_073-h.1
+    span:
+    - body
+    - 0
+    - 2164
+  label: 第七十三回獲細作將計就計
+  type: section
+  level: 1
+- ref:
+    seq: 74
+    marker_id: KR4k0078_kf_074-h.1
+    span:
+    - body
+    - 0
+    - 2156
+  label: 第七十四回現銅橋天賜奇祥
+  type: section
+  level: 1
+- ref:
+    seq: 75
+    marker_id: KR4k0078_kf_075-h.1
+    span:
+    - body
+    - 0
+    - 2402
+  label: 第七十五回賜鐵券功臣受爵
+  type: section
+  level: 1
+- ref:
+    seq: 76
+    marker_id: KR4k0078_kf_076-h.1
+    span:
+    - body
+    - 0
+    - 2181
+  label: 第七十六回取西川劍閣兵降
+  type: section
+  level: 1
+- ref:
+    seq: 77
+    marker_id: KR4k0078_kf_077-h.1
+    span:
+    - body
+    - 0
+    - 3042
+  label: 第七十七回練猢猻成都大戰
+  type: section
+  level: 1
+- ref:
+    seq: 78
+    marker_id: KR4k0078_kf_078-h.1
+    span:
+    - body
+    - 0
+    - 3794
+  label: 第七十八回皇帝廟祭祀先皇
+  type: section
+  level: 1
+- ref:
+    seq: 79
+    marker_id: KR4k0078_kf_079-h.1
+    span:
+    - body
+    - 0
+    - 3228
+  label: 第七十九回唐之淳便殿見駕
+  type: section
+  level: 1
+- ref:
+    seq: 80
+    marker_id: KR4k0078_kf_080-h.1
+    span:
+    - body
+    - 0
+    - 1831
+  label: 第八十回定山河慶賀封王
+  type: section
+  level: 1
+metadata:
+  title: 英烈傳
+  identifiers:
+    krp: KR4k0078
+  tags:
+    kr-categories: KR4k
+  source:
+    repository: tls-texts
+    path: data/tls/KR4k0078.xml
+  edition:
+    short: bkk
+hash: sha256:f4911562d98506d0d241fd7aa3325a7aeb69a50b63284b26c88d5a642b132caf
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
